@@ -212,7 +212,8 @@ h1 { font-size: 24px; font-weight: 600; letter-spacing: -.5px; }
 .loading-screen > span { font-size: 64px; }
 .loading-screen h1 { margin: 20px 0; }
 .loading-screen p { margin: 16px; }
-.loading-screen progress { accent-color: var(--accent); width: 160px; height: 5px; }
+.loading-progress { width: 160px; height: 5px; margin: 0 auto; overflow: hidden; border-radius: 999px; background: var(--line); }
+.loading-progress::after { content: ""; display: block; width: var(--blazor-load-percentage, 0%); height: 100%; background: var(--accent); }
 #blazor-error-ui { display: none; background: #553827; color: #fff0de; padding: 16px; position: fixed; bottom: 0; left: 0; right: 0; z-index: 100; text-align: center; font-size: 14px; }
 #blazor-error-ui a { margin-left: 12px; }
 @media (max-width: 1100px) {

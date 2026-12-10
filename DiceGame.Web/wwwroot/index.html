@@ -18,13 +18,8 @@
       <div class="loading-screen">
         <span>⚄</span>
         <h1>Dice Game</h1>
-        <p>Loading game…</p>
-        <progress
-          id="loading-progress"
-          max="100"
-          value="0"
-          aria-label="Loading game"
-        ></progress>
+        <p role="status">Loading game…</p>
+        <div class="loading-progress" aria-hidden="true"></div>
       </div>
     </div>
     <div id="blazor-error-ui" role="alert">
